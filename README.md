@@ -35,3 +35,9 @@ iverilog -s alu_tb -o alu.out alu.v alu_tb.v
 vvp alu.out
 gtkwave alu.vcd
 ~~~
+## Simulation Waveforms
+
+The following GTKWave simulation demonstrates all 16 ALU
+operations along with Zero, Sign, Carry and Overflow flags.
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/de3273ef-6fb3-4425-be24-506ed5f4a562" />
+
