@@ -1,0 +1,18 @@
+op=0000 failed=0/65536
+op=0001 failed=0/65536
+op=0010 failed=0/65536
+op=0011 failed=0/65536
+op=0100 failed=0/65536
+op=0101 failed=0/65536
+op=0110 failed=0/65536
+op=0111 failed=0/65536
+op=1000 failed=0/65536
+op=1001 failed=0/65536
+op=1010 failed=0/65536
+op=1011 failed=0/65536
+op=1100 failed=0/65536
+op=1101 failed=0/65536
+op=1110 failed=0/65536
+op=1111 failed=0/65536
+Total=1048576 Passed=1048576 Failed=0
+alu_verify.v:64: $finish called at 1048576000 (1ps)
