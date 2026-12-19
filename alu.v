@@ -10,7 +10,7 @@ module alu(
 
 );
 
-    // Write your logic here
+
     always @(*) begin
     Carry = 1'b0;
     Overflow = 1'b0;
